@@ -1,11 +1,8 @@
-import { Text, View } from 'react-native';
+import { Stack } from 'expo-router';
+import './global.css';
 
 const RootLayout = () => {
-  return (
-    <View>
-      <Text>RootLayout</Text>
-    </View>
-  )
-}
+  return <Stack />;
+};
 
 export default RootLayout
