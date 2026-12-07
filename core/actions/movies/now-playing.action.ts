@@ -1,9 +1,10 @@
+import { MovieDBMoviesResponse } from "../../../infraestructure/interfaces/moviedb-response";
 import { movieApi } from "../api/movie-api";
 
 export const nowPlayingAction = async() => {
     try {
-        const { data } = await movieApi.get('/now_playing');
-        console.log(JSON.stringify(data, null, 2));
+        const { data } = await movieApi.get<MovieDBMoviesResponse>('/now_playing');
+        // console.log(JSON.stringify(data, null, 2));
 
     } catch (error) {
         console.log(error);
