@@ -1,5 +1,6 @@
 import { ActivityIndicator, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
+import MainSlideshow from "../../../presentation/components/MainSlideshow";
 import { useMovies } from "../../../presentation/hooks/useMovies";
 
 const HomeScreen = () => {
@@ -17,6 +18,9 @@ const HomeScreen = () => {
   return (
     <View className="mt-2" style={{ paddingTop: safeaArea.top }}>
       <Text className="text-3xl font-bold px-4 mb-2">HolaScreen</Text>
+
+      {/* Carousel de imágenes */}
+      <MainSlideshow movies={nowPlayingQuery.data ?? []} />
     </View>
   );
 };
