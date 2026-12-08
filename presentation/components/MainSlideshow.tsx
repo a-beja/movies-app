@@ -1,4 +1,5 @@
 import { Text, View } from "react-native";
+import { Carousel } from "react-native-reanimated-carousel";
 import { Movie } from "../../infraestructure/interfaces/movie.interface";
 
 interface Props {
@@ -7,8 +8,11 @@ interface Props {
 
 const MainSlideshow = ({ movies }: Props) => {
   return (
-    <View>
-      <Text>MainSlideshow</Text>
+    <View className="h-[250px] w-full">
+      <Carousel
+        data={movies}
+        renderItem={({ item }) => <Text>{item.title}</Text>}
+      />
     </View>
   );
 };
