@@ -4,6 +4,7 @@
   "main": "expo-router/entry",
   "dependencies": {
     "@expo/ui": "~58.1.0",
+    "@tanstack/react-query": "^5.108.6",
     "axios": "^1.22.0",
     "expo": "~58.1.1",
     "expo-constants": "~58.0.16",
@@ -41,8 +42,7 @@
     "reset-project": "node ./scripts/reset-project.js",
     "android": "expo start --android",
     "ios": "expo start --ios",
-    "web": "expo start --web",
-    "lint": "expo lint"
+    "web": "expo start --web"
   },
   "private": true
 }
