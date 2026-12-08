@@ -7,6 +7,7 @@ export const nowPlayingAction = async() => {
         const { data } = await movieApi.get<MovieDBMoviesResponse>('/now_playing');
         // console.log(JSON.stringify(data, null, 2));
 
+        // const movies = data.results.map((map) => MovieMapper.fromTheMovieDBToMovie(map) );
         const movies = data.results.map( MovieMapper.fromTheMovieDBToMovie );
         console.log(JSON.stringify(movies, null, 2));
 
