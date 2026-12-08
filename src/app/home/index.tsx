@@ -7,7 +7,7 @@ const HomeScreen = () => {
   return (
     <View>
       <Text>HomeScreen</Text>
-      <Text>{JSON.stringify(nowPlayingQuery.data)}</Text>
+      <Text>{JSON.stringify(nowPlayingQuery.data, null, 2)}</Text>
     </View>
   );
 };
