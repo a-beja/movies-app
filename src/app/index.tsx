@@ -1,9 +1,8 @@
 import { Text, View } from 'react-native';
-import { nowPlayingAction } from '../../core/actions/movies/now-playing.action';
 
 const App = () => {
 
-  nowPlayingAction();
+  // nowPlayingAction();
 
   
   return (
