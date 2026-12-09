@@ -4,11 +4,12 @@ interface Props {
   id: number;
   poster: string;
   smallPoster?: boolean;
+  className?: string;
 }
 
-const MoviePoster = ({ id, poster, smallPoster = false }: Props) => {
+const MoviePoster = ({ id, poster, smallPoster = false, className }: Props) => {
   return (
-    <Pressable>
+    <Pressable className={`active:opacity-90 px-2 ${className}`}>
       <Image
         source={{ uri: poster }}
         className="shadow-lg w-full h-full"
