@@ -1,4 +1,4 @@
-import { useRef } from "react";
+import { useEffect, useRef } from "react";
 import {
   FlatList,
   NativeScrollEvent,
@@ -24,6 +24,12 @@ const MovieHorizontalList = ({
 }: Props) => {
   const isLoading = useRef(false);
 
+  useEffect(() => {
+    setTimeout(() => {
+      isLoading.current = false;
+    }, 200);
+  }, [movies]);
+
   const onScroll = (event: NativeSyntheticEvent<NativeScrollEvent>) => {
     if (isLoading.current) return;
 
@@ -38,6 +44,8 @@ const MovieHorizontalList = ({
     // TODO:
     console.log("Cargar siguientes películas");
     loadNextPage && loadNextPage();
+
+    isLoading.current = false;
   };
 
   return (
