@@ -11,10 +11,11 @@ const MoviePoster = ({ id, poster, smallPoster = false }: Props) => {
     <Pressable>
       <Image
         source={{ uri: poster }}
-        className="shadow-lg rounded-2xl w-full h-full"
+        className="shadow-lg w-full h-full"
         style={{
           width: smallPoster ? 85 : 150,
           height: smallPoster ? 130 : 250,
+          borderRadius: 16,
         }}
         resizeMode="cover"
       />
