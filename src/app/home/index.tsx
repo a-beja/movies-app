@@ -25,7 +25,7 @@ const HomeScreen = () => {
 
       {/* Popular */}
       <MovieHorizontalList
-        title="Populares"
+        title="Popular Movies"
         movies={popularQuery.data ?? []}
       />
     </View>
