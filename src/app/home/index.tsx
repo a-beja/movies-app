@@ -34,6 +34,7 @@ const HomeScreen = () => {
           title="Top Rated Movies"
           movies={topRatedQuery.data?.pages.flat() ?? []}
           className="mb-6"
+          loadNextPage={topRatedQuery.fetchNextPage}
         />
         {/* Upcoming Rated */}
         <MovieHorizontalList
