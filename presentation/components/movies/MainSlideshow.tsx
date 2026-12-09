@@ -16,6 +16,7 @@ const MainSlideshow = ({ movies }: Props) => {
       <View className="h-[250px] w-full">
         <Carousel
           data={movies}
+          itemSize={200}
           renderItem={({ item }) => (
             <MoviePoster id={item.id} poster={item.poster} />
           )}
@@ -25,7 +26,7 @@ const MainSlideshow = ({ movies }: Props) => {
             justifyContent: "center",
             alignItems: "center",
           }}
-          layout={{ type: "parallax" }}
+          layout={{ type: "parallax", scale: 0.9, offset: 50 }}
           defaultIndex={1}
         />
       </View>
