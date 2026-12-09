@@ -1,7 +1,7 @@
 import { Text, useWindowDimensions, View } from "react-native";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { Carousel } from "react-native-reanimated-carousel";
-import { Movie } from "../../infraestructure/interfaces/movie.interface";
+import { Movie } from "../../../infraestructure/interfaces/movie.interface";
 
 interface Props {
   movies: Movie[];

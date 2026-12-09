@@ -1,6 +1,6 @@
 import { ActivityIndicator, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import MainSlideshow from "../../../presentation/components/MainSlideshow";
+import MainSlideshow from "../../../presentation/components/movies/MainSlideshow";
 import { useMovies } from "../../../presentation/hooks/useMovies";
 
 const HomeScreen = () => {
