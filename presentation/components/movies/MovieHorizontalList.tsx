@@ -13,9 +13,15 @@ interface Props {
   title?: string;
   movies: Movie[];
   className?: string;
+  loadNextPage?: () => void;
 }
 
-const MovieHorizontalList = ({ title, movies, className }: Props) => {
+const MovieHorizontalList = ({
+  title,
+  movies,
+  className,
+  loadNextPage,
+}: Props) => {
   const isLoading = useRef(false);
 
   const onScroll = (event: NativeSyntheticEvent<NativeScrollEvent>) => {
@@ -29,8 +35,9 @@ const MovieHorizontalList = ({ title, movies, className }: Props) => {
 
     isLoading.current = true;
 
-    // TODO
+    // TODO:
     console.log("Cargar siguientes películas");
+    loadNextPage && loadNextPage();
   };
 
   return (
