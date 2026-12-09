@@ -16,7 +16,7 @@ const MovieHorizontalList = ({ title, movies, className }: Props) => {
         horizontal
         data={movies}
         showsHorizontalScrollIndicator={false}
-        ItemSeparatorComponent={() => <View style={{ width: 16 }} />}
+        ItemSeparatorComponent={() => <View style={{ width: 10 }} />}
         keyExtractor={(item) => `${item.id}`}
         renderItem={({ item }) => (
           <MoviePoster id={item.id} poster={item.poster} smallPoster />

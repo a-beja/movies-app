@@ -24,7 +24,7 @@ const MainSlideshow = ({ movies }: Props) => {
           justifyContent: "center",
           alignItems: "center",
         }}
-        layout={{ type: "parallax", scale: 0.9, offset: 55 }}
+        layout={{ type: "parallax", scale: 0.9, offset: 65 }}
         defaultIndex={1}
       />
     </View>
