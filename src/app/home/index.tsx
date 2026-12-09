@@ -17,7 +17,7 @@ const HomeScreen = () => {
 
   return (
     <View className="mt-2" style={{ paddingTop: safeaArea.top }}>
-      <Text className="text-3xl font-bold px-4 mb-2">HolaScreen</Text>
+      <Text className="text-3xl font-bold px-4 mb-2">Movies App</Text>
 
       {/* Carousel de imágenes */}
       <MainSlideshow movies={nowPlayingQuery.data ?? []} />
