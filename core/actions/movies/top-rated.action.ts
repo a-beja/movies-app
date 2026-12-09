@@ -2,9 +2,9 @@ import { MovieDBMoviesResponse } from "../../../infraestructure/interfaces/movie
 import { MovieMapper } from "../../../infraestructure/mappers/movie.mapper";
 import { movieApi } from "../api/movie-api";
 
-export const popularAction = async () => {
+export const topRatedAction = async () => {
   try {
-    const { data } = await movieApi.get<MovieDBMoviesResponse>("/popular");
+    const { data } = await movieApi.get<MovieDBMoviesResponse>("/top_rated");
     // console.log(JSON.stringify(data, null, 2));
 
     // const movies = data.results.map((map) => MovieMapper.fromTheMovieDBToMovie(map) );
