@@ -19,7 +19,7 @@ export const useMovies = () => {
 
   const topRatedQuery = useQuery({
     queryKey: ["movies", "topRated"],
-    queryFn: topRatedAction,
+    queryFn: () => topRatedAction({ page: 2 }),
     staleTime: 1000 * 60 * 60 * 24, // fresh for 24h
   });
 
