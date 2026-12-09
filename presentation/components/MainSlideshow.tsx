@@ -1,4 +1,4 @@
-import { Text, View } from "react-native";
+import { Text, useWindowDimensions, View } from "react-native";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { Carousel } from "react-native-reanimated-carousel";
 import { Movie } from "../../infraestructure/interfaces/movie.interface";
@@ -8,13 +8,22 @@ interface Props {
 }
 
 const MainSlideshow = ({ movies }: Props) => {
+  const width = useWindowDimensions().width;
+
   return (
-    <GestureHandlerRootView style={{ flex: 1 }}>
+    <GestureHandlerRootView>
       <View className="h-[250px] w-full">
         <Carousel
-          style={{ width: 200, height: 350 }}
           data={movies}
           renderItem={({ item }) => <Text>{item.title}</Text>}
+          style={{
+            width,
+            height: 250,
+            justifyContent: "center",
+            alignItems: "center",
+          }}
+          layout={{ type: "parallax" }}
+          defaultIndex={1}
         />
       </View>
     </GestureHandlerRootView>
