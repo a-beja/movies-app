@@ -3,5 +3,10 @@
     "source.fixAll": "explicit",
     "source.organizeImports": "explicit",
     "source.sortMembers": "explicit"
+  },
+  "workbench.tree.renderIndentGuides": "always",
+  "workbench.tree.indent": 18,
+  "workbench.colorCustomizations": {
+    "tree.indentGuidesStroke": "#acee27"
   }
 }
