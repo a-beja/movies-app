@@ -32,5 +32,7 @@ export const useMovies = () => {
   return {
     nowPlayingQuery,
     popularQuery,
+    topRatedQuery,
+    upcomingQuery,
   };
 };

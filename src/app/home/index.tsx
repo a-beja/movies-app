@@ -6,7 +6,8 @@ import { useMovies } from "../../../presentation/hooks/useMovies";
 
 const HomeScreen = () => {
   const safeaArea = useSafeAreaInsets();
-  const { nowPlayingQuery, popularQuery } = useMovies();
+  const { nowPlayingQuery, popularQuery, topRatedQuery, upcomingQuery } =
+    useMovies();
 
   if (nowPlayingQuery.isLoading) {
     return (
@@ -27,6 +28,19 @@ const HomeScreen = () => {
       <MovieHorizontalList
         title="Popular Movies"
         movies={popularQuery.data ?? []}
+        className="mb-6"
+      />
+
+      {/* Top Rated */}
+      <MovieHorizontalList
+        title="Top Rated Movies"
+        movies={topRatedQuery.data ?? []}
+      />
+
+      {/* Upcoming Rated */}
+      <MovieHorizontalList
+        title="Upcoming Movies"
+        movies={upcomingQuery.data ?? []}
       />
     </View>
   );
