@@ -1,4 +1,4 @@
-import { ActivityIndicator, Text, View } from "react-native";
+import { ActivityIndicator, ScrollView, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import MainSlideshow from "../../../presentation/components/movies/MainSlideshow";
 import MovieHorizontalList from "../../../presentation/components/movies/MovieHorizontalList";
@@ -18,31 +18,31 @@ const HomeScreen = () => {
   }
 
   return (
-    <View className="mt-2" style={{ paddingTop: safeaArea.top }}>
-      <Text className="text-3xl font-bold px-4 mb-2">Movies App</Text>
-
-      {/* Carousel de imágenes */}
-      <MainSlideshow movies={nowPlayingQuery.data ?? []} />
-
-      {/* Popular */}
-      <MovieHorizontalList
-        title="Popular Movies"
-        movies={popularQuery.data ?? []}
-        className="mb-6"
-      />
-
-      {/* Top Rated */}
-      <MovieHorizontalList
-        title="Top Rated Movies"
-        movies={topRatedQuery.data ?? []}
-      />
-
-      {/* Upcoming Rated */}
-      <MovieHorizontalList
-        title="Upcoming Movies"
-        movies={upcomingQuery.data ?? []}
-      />
-    </View>
+    <ScrollView>
+      <View className="mt-2" style={{ paddingTop: safeaArea.top }}>
+        <Text className="text-3xl font-bold px-4 mb-2">Movies App</Text>
+        {/* Carousel de imágenes */}
+        <MainSlideshow movies={nowPlayingQuery.data ?? []} />
+        {/* Popular */}
+        <MovieHorizontalList
+          title="Popular Movies"
+          movies={popularQuery.data ?? []}
+          className="mb-6"
+        />
+        {/* Top Rated */}
+        <MovieHorizontalList
+          title="Top Rated Movies"
+          movies={topRatedQuery.data ?? []}
+          className="mb-6"
+        />
+        {/* Upcoming Rated */}
+        <MovieHorizontalList
+          title="Upcoming Movies"
+          movies={upcomingQuery.data ?? []}
+          className="mb-10"
+        />
+      </View>
+    </ScrollView>
   );
 };
 
