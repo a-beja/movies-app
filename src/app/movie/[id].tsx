@@ -4,6 +4,14 @@ const MovieScreen = () => {
   return (
     <View>
       <Text>MovieScreen</Text>
+      <Text>MovieScreen</Text>
+      <Text>MovieScreen</Text>
+      <Text>MovieScreen</Text>
+      <Text>MovieScreen</Text>
+      <Text>MovieScreen</Text>
+      <Text>MovieScreen</Text>
+      <Text>MovieScreen</Text>
+      <Text>MovieScreen</Text>
     </View>
   );
 };
