@@ -10,5 +10,10 @@
     "tree.indentGuidesStroke": "#2b6020",
     "editor.lineHighlightBackground": "#952d5f26",
     "editor.lineHighlightBorder": "#a140dd"
+  },
+  "files.exclude": {
+    "node_modules/": true,
+    ".claude/": true,
+    ".expo/": true
   }
 }
