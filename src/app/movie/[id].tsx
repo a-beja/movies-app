@@ -1,5 +1,5 @@
 import { useLocalSearchParams } from "expo-router";
-import { ActivityIndicator, Text, View } from "react-native";
+import { ActivityIndicator, ScrollView, Text, View } from "react-native";
 import { useMovie } from "../../../presentation/hooks/useMovie";
 
 const MovieScreen = () => {
@@ -16,17 +16,9 @@ const MovieScreen = () => {
   }
 
   return (
-    <View>
-      <Text>MovieScreen</Text>
-      <Text>MovieScreen</Text>
-      <Text>MovieScreen</Text>
-      <Text>MovieScreen</Text>
-      <Text>MovieScreen</Text>
-      <Text>MovieScreen</Text>
-      <Text>MovieScreen</Text>
-      <Text>MovieScreen</Text>
-      <Text>MovieScreen</Text>
-    </View>
+    <ScrollView>
+      <Text>{movieQuery.data?.title ?? "No tiene"}</Text>
+    </ScrollView>
   );
 };
 
