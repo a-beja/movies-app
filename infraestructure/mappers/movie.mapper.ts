@@ -1,4 +1,4 @@
-import { Movie } from "../interfaces/movie.interface";
+import { CompleteMovie, Movie } from "../interfaces/movie.interface";
 import { MovieDBMovieResponse } from "../interfaces/moviedb-movie.response";
 import { Result } from "../interfaces/moviedb-response";
 
@@ -32,7 +32,9 @@ export class MovieMapper {
       rating: movie.vote_average,
       budget: movie.budget,
       duration: movie.runtime,
-      genres: movie.genres,
+      genres: movie.genres.map((g) => g.name),
+      originalTitle: movie.original_title,
+      productionCompanies: movie.production_companies.map((c) => c.name),
     };
   };
 }
