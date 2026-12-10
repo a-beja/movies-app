@@ -6,6 +6,8 @@ export const getMovieByIdAction = async (id: number) => {
   try {
     const { data } = await movieApi.get<MovieDBMovieResponse>(`/${id}`);
 
+    console.log("Película - HTTP cargada");
+
     return MovieMapper.fromTheMovieDBToCompleteMovie(data);
   } catch (error) {
     console.log(error);
