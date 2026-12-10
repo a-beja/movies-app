@@ -1,17 +1,12 @@
-import { MovieDBMoviesResponse } from "../../../infraestructure/interfaces/moviedb-response";
-import { MovieMapper } from "../../../infraestructure/mappers/movie.mapper";
+import { MovieDBMovieResponse } from "../../../infraestructure/interfaces/moviedb-movie.response";
 import { movieApi } from "../api/movie-api";
 
 export const getMovieByIdAction = async (id: number) => {
   try {
-    const { data } = await movieApi.get<MovieDBMoviesResponse>(`/${id}`);
-    // console.log(JSON.stringify(data, null, 2));
+    const { data } = await movieApi.get<MovieDBMovieResponse>(`/${id}`);
+    console.log(data);
 
-    // const movies = data.results.map((map) => MovieMapper.fromTheMovieDBToMovie(map) );
-    const movies = data.results.map(MovieMapper.fromTheMovieDBToMovie);
-    // console.log(JSON.stringify(movies, null, 2));
-
-    return movies;
+    return data;
   } catch (error) {
     console.log(error);
     throw "Cannot load now playing movies";
