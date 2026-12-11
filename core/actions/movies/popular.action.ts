@@ -5,12 +5,8 @@ import { movieApi } from "../api/movie-api";
 export const popularAction = async () => {
   try {
     const { data } = await movieApi.get<MovieResponse>("/popular");
-    // console.log(JSON.stringify(data, null, 2));
 
-    // const movies = data.results.map((map) => MovieMapper.fromTheMovieDBToMovie(map) );
     const movies = data.results.map(MovieMapper.toMovieEntity);
-    // console.log(JSON.stringify(movies, null, 2));
-
     return movies;
   } catch (error) {
     console.log(error);

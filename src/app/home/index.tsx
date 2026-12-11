@@ -6,8 +6,7 @@ import { useMovies } from "../../../presentation/hooks/useMovies";
 
 const HomeScreen = () => {
   const safeaArea = useSafeAreaInsets();
-  const { nowPlayingQuery, popularQuery, topRatedQuery, upcomingQuery } =
-    useMovies();
+  const { nowPlayingQuery, popularQuery, topRatedQuery, upcomingQuery } = useMovies();
 
   if (nowPlayingQuery.isLoading) {
     return (
