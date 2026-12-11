@@ -1,5 +1,6 @@
-import { MovieEntity, MoviesEntity } from "../../core/entities/movie.entity";
-import { MovieResponse } from "../interfaces/movie.response";
+import { MovieEntity } from "../../core/entities/movie.entity";
+import { MoviesEntity } from "../../core/entities/movies.entity";
+import { MovieResponse } from "../interfaces/movie-details.response";
 import { Result } from "../interfaces/movies.response";
 
 export class MovieMapper {
