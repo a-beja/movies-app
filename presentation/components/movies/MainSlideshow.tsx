@@ -1,6 +1,6 @@
 import { useWindowDimensions, View } from "react-native";
 import { Carousel } from "react-native-reanimated-carousel";
-import { Movie } from "../../../infraestructure/interfaces/movie.interface";
+import { Movie } from "../../../infraestructure/interfaces/movie-summary.response";
 import MoviePoster from "./MoviePoster";
 
 interface Props {

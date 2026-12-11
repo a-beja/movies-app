@@ -1,4 +1,4 @@
-export interface Movie {
+export interface MovieSummary {
   id: number;
   title: string;
   description: string;
@@ -8,7 +8,7 @@ export interface Movie {
   backdrop: string;
 }
 
-export interface CompleteMovie extends Movie {
+export interface MovieDetail extends MovieSummary {
   genres: string[];
   duration: number;
   budget: number;

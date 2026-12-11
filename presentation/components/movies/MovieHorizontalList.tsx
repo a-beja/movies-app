@@ -6,7 +6,7 @@ import {
   Text,
   View,
 } from "react-native";
-import { Movie } from "../../../infraestructure/interfaces/movie.interface";
+import { Movie } from "../../../infraestructure/interfaces/movie-summary.response";
 import MoviePoster from "./MoviePoster";
 
 interface Props {
