@@ -1,5 +1,5 @@
 import { useQuery } from "@tanstack/react-query";
-import { getMovieActors } from "../../core/actions/cast/get-movie-actors";
+import { getMovieActors } from "../../core/actions/cast/get-movie-actors.actions";
 
 export const useCast = (id: number) => {
   const castQuery = useQuery({

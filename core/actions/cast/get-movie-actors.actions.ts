@@ -6,7 +6,7 @@ export const getMovieActors = async (id: number) => {
   try {
     const { data } = await movieApi.get<CastResponse>(`/${id}/credits`);
 
-    return CastMapper.toCastEntity(data);
+    return data.cast.map(CastMapper.toCastEntity);
   } catch (error) {
     console.log(error);
     throw "Cannot load now playing movies";
