@@ -3,7 +3,7 @@ import { MovieResponse } from "../interfaces/movie.response";
 import { Result } from "../interfaces/movies.response";
 
 export class MovieMapper {
-  static fromTheMovieDBToMovie = (movie: Result): MoviesEntity => {
+  static toMoviesEntity = (movie: Result): MoviesEntity => {
     return {
       id: movie.id,
       title: movie.title,
@@ -17,9 +17,7 @@ export class MovieMapper {
     };
   };
 
-  static fromTheMovieDBToCompleteMovie = (
-    movie: MovieResponse,
-  ): MovieEntity => {
+  static toMovieEntity = (movie: MovieResponse): MovieEntity => {
     return {
       id: movie.id,
       title: movie.title,
