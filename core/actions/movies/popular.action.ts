@@ -1,14 +1,14 @@
-import { MovieDBMoviesResponse } from "../../../infraestructure/interfaces/movie.response";
+import { MovieResponse } from "../../../infraestructure/interfaces/movie.response";
 import { MovieMapper } from "../../../infraestructure/mappers/movie.mapper";
 import { movieApi } from "../api/movie-api";
 
 export const popularAction = async () => {
   try {
-    const { data } = await movieApi.get<MovieDBMoviesResponse>("/popular");
+    const { data } = await movieApi.get<MovieResponse>("/popular");
     // console.log(JSON.stringify(data, null, 2));
 
     // const movies = data.results.map((map) => MovieMapper.fromTheMovieDBToMovie(map) );
-    const movies = data.results.map(MovieMapper.fromTheMovieDBToMovie);
+    const movies = data.results.map(MovieMapper.toMovieEntity);
     // console.log(JSON.stringify(movies, null, 2));
 
     return movies;
