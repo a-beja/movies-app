@@ -19,7 +19,13 @@ const MovieHeader = ({ poster, originalTitle, title }: Props) => {
         <View className="relative flex-1 overflow-hidden rounded-[25px]">
           <Image source={{ uri: poster }} resizeMode="cover" className="h-full w-full" />
           <LinearGradient
-            colors={["rgba(0,0,0,0.38)", "transparent"]}
+            colors={[
+              "rgba(0,0,0,0.32)",
+              "rgba(0,0,0,0.2)",
+              "rgba(0,0,0,0.08)",
+              "transparent",
+            ]}
+            locations={[0, 0.35, 0.72, 1]}
             start={[0, 0]}
             pointerEvents="none"
             style={{
@@ -27,7 +33,7 @@ const MovieHeader = ({ poster, originalTitle, title }: Props) => {
               top: 0,
               left: 0,
               right: 0,
-              height: "40%",
+              height: "70%",
             }}
           />
           <Pressable
