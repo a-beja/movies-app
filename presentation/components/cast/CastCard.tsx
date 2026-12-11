@@ -16,6 +16,8 @@ export const CastCard = ({ cast }: Props) => {
         keyExtractor={(item) => item.id.toString()}
         horizontal
         showsHorizontalScrollIndicator={false}
+        contentContainerStyle={{ paddingHorizontal: 15 }}
+        ItemSeparatorComponent={() => <View style={{ width: 24 }} />}
         renderItem={({ item }) => <ActorCard actor={item} />}
       />
     </View>

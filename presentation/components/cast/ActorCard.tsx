@@ -7,7 +7,7 @@ interface Props {
 
 export const ActorCard = ({ actor }: Props) => {
   return (
-    <View className="mx-10 w-[60px]">
+    <View className="w-[100px]">
       <Image
         source={{ uri: actor.avatar }}
         className="w-[100px] h-[150] rounded-2xl shadow"
