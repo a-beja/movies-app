@@ -32,7 +32,7 @@ const MovieScreen = () => {
       <MovieDescription movie={movieQuery.data} />
 
       {/* Movie Cast */}
-      <CastCard actor={castQuery.data ?? []} />
+      <CastCard cast={castQuery.data ?? []} />
     </ScrollView>
   );
 };
