@@ -6,12 +6,12 @@ import {
   Text,
   View,
 } from "react-native";
-import { MovieResponse } from "../../../infraestructure/interfaces/movie.response";
+import { MovieEntity } from "../../../core/entities/movie.entity";
 import MoviePoster from "./MoviePoster";
 
 interface Props {
   title?: string;
-  movies: MovieResponse[];
+  movies: MovieEntity[];
   className?: string;
   loadNextPage?: () => void;
 }

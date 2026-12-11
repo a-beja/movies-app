@@ -1,10 +1,10 @@
 import { useWindowDimensions, View } from "react-native";
 import { Carousel } from "react-native-reanimated-carousel";
-import { MovieResponse } from "../../../infraestructure/interfaces/movie.response";
+import { MovieEntity } from "../../../core/entities/movie.entity";
 import MoviePoster from "./MoviePoster";
 
 interface Props {
-  movies: MovieResponse[];
+  movies: MovieEntity[];
 }
 
 const MainSlideshow = ({ movies }: Props) => {
