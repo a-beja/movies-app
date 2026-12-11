@@ -3,7 +3,7 @@ import { ActivityIndicator, ScrollView, Text, View } from "react-native";
 import { useMovie } from "../../../presentation/hooks/useMovie";
 
 const MovieScreen = () => {
-  const { id } = useLocalSearchParams();
+  const { id } = useLocalSearchParams<{ id: string }>();
   const { movieQuery } = useMovie(+id);
 
   if (movieQuery.isLoading) {
