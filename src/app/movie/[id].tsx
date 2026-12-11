@@ -1,10 +1,12 @@
 import { useLocalSearchParams } from "expo-router";
 import { ActivityIndicator, ScrollView, Text, View } from "react-native";
+import MovieDescription from "../../../presentation/components/movie/MovieDescription";
 import MovieHeader from "../../../presentation/components/movie/MovieHeader";
 import { useMovie } from "../../../presentation/hooks/useMovie";
 
 const MovieScreen = () => {
   const { id } = useLocalSearchParams<{ id: string }>();
+
   const { movieQuery } = useMovie(+id);
 
   if (movieQuery.isLoading || !movieQuery.data) {
@@ -17,14 +19,17 @@ const MovieScreen = () => {
   }
 
   return (
-    <ScrollView>
+    <ScrollView className="bg-neutral-100">
       <MovieHeader
+        originalTitle={movieQuery.data.originalTitle}
         poster={movieQuery.data.poster}
         title={movieQuery.data.title}
-        originalTitle={movieQuery.data.originalTitle}
       />
+
+      <MovieDescription movie={movieQuery.data} />
+
+      {/* Movie Cast */}
     </ScrollView>
   );
 };
-
 export default MovieScreen;
