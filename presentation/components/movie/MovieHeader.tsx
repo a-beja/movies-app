@@ -1,7 +1,8 @@
 import { Ionicons } from "@expo/vector-icons";
-import { LinearGradient } from "expo-linear-gradient";
 import { router } from "expo-router";
 import { Image, Pressable, Text, useWindowDimensions, View } from "react-native";
+
+import { LinearGradient } from "expo-linear-gradient";
 
 interface Props {
   poster: string;
