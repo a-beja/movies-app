@@ -1,10 +1,10 @@
-export interface TopLevel {
+export interface CastResponse {
   id: number;
-  cast: Cast[];
-  crew: Cast[];
+  cast: Result[];
+  crew: Result[];
 }
 
-export interface Cast {
+export interface Result {
   adult: boolean;
   gender: number;
   id: number;
