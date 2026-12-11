@@ -1,13 +1,16 @@
 import { useLocalSearchParams } from "expo-router";
 import { ActivityIndicator, ScrollView, Text, View } from "react-native";
+import CastCard from "../../../presentation/components/cast/CastCard";
 import MovieDescription from "../../../presentation/components/movie/MovieDescription";
 import MovieHeader from "../../../presentation/components/movie/MovieHeader";
+import { useCast } from "../../../presentation/hooks/useCast";
 import { useMovie } from "../../../presentation/hooks/useMovie";
 
 const MovieScreen = () => {
   const { id } = useLocalSearchParams<{ id: string }>();
 
   const { movieQuery } = useMovie(+id);
+  const { castQuery } = useCast(+id);
 
   if (movieQuery.isLoading || !movieQuery.data) {
     return (
@@ -29,6 +32,7 @@ const MovieScreen = () => {
       <MovieDescription movie={movieQuery.data} />
 
       {/* Movie Cast */}
+      <CastCard actor={castQuery.data ?? []} />
     </ScrollView>
   );
 };
