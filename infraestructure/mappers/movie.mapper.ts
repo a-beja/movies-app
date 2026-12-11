@@ -1,9 +1,11 @@
-import { MovieDBMovieResponse } from "../interfaces/movie-detail.response";
-import { CompleteMovie, Movie } from "../interfaces/movie-summary.response";
-import { Result } from "../interfaces/movies-response";
+import {
+  MovieDetail,
+  MovieSummary,
+} from "../interfaces/movie-summary.response";
+import { Result } from "../interfaces/movies.response";
 
 export class MovieMapper {
-  static fromTheMovieDBToMovie = (movie: Result): Movie => {
+  static fromTheMovieDBToMovie = (movie: Result): MovieSummary => {
     return {
       id: movie.id,
       title: movie.title,
@@ -19,7 +21,7 @@ export class MovieMapper {
 
   static fromTheMovieDBToCompleteMovie = (
     movie: MovieDBMovieResponse,
-  ): CompleteMovie => {
+  ): MovieDetail => {
     return {
       id: movie.id,
       title: movie.title,

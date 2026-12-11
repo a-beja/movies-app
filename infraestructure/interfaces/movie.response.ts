@@ -1,4 +1,4 @@
-export interface MovieDetailResponse {
+export interface MovieResponse {
   adult: boolean;
   backdrop_path: string;
   belongs_to_collection: BelongsToCollection;
