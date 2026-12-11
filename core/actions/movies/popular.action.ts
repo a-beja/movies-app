@@ -1,4 +1,4 @@
-import { MovieDBMoviesResponse } from "../../../infraestructure/interfaces/movies.response";
+import { MovieDBMoviesResponse } from "../../../infraestructure/interfaces/movie.response";
 import { MovieMapper } from "../../../infraestructure/mappers/movie.mapper";
 import { movieApi } from "../api/movie-api";
 

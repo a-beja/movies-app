@@ -1,4 +1,4 @@
-export interface MoviesResponse {
+export interface MovieResponse {
   dates: Dates;
   page: number;
   results: Result[];

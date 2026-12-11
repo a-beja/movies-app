@@ -1,10 +1,9 @@
-import { MovieEntity } from "../../core/entities/movie-details.entity";
-import { MoviesEntity } from "../../core/entities/movie.entity";
-import { MovieResponse } from "../interfaces/movie-details.response";
-import { Result } from "../interfaces/movies.response";
+import { MovieDetailsEntity } from "../../core/entities/movie-details.entity";
+import { MovieEntity } from "../../core/entities/movie.entity";
+import { MovieResponse, Result } from "../interfaces/movie.response";
 
 export class MovieMapper {
-  static toMoviesEntity = (movie: Result): MoviesEntity => {
+  static toMoviesEntity = (movie: Result): MovieEntity => {
     return {
       id: movie.id,
       title: movie.title,
@@ -18,7 +17,7 @@ export class MovieMapper {
     };
   };
 
-  static toMovieEntity = (movie: MovieResponse): MovieEntity => {
+  static toMovieEntity = (movie: MovieResponse): MovieDetailsEntity => {
     return {
       id: movie.id,
       title: movie.title,
