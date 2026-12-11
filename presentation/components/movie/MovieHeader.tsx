@@ -12,7 +12,7 @@ const MovieHeader = ({ poster, originalTitle, title }: Props) => {
     <>
       <View style={{ height: screenHeight * 0.7 }} className="shadow-xl shadow-black/20">
         <View className="flex-1 rounded-b-[25px] overflow-hidden">
-          <Image source={{ uri: poster }} resizeMode="cover" />
+          <Image source={{ uri: poster }} resizeMode="cover" className="flex-1" />
         </View>
       </View>
     </>
