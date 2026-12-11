@@ -8,8 +8,8 @@ interface Props {
 
 export const CastCard = ({ cast }: Props) => {
   return (
-    <View className="mt-5 mb-20">
-      <Text className="font-bold text-2xl px-5">Actores</Text>
+    <View className=" mb-20">
+      <Text className="font-bold text-2xl px-5 mb-3">Actores</Text>
 
       <FlatList
         data={cast}
