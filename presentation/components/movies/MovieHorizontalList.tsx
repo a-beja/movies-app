@@ -38,7 +38,14 @@ const MovieHorizontalList = ({ title, movies, className, loadNextPage }: Props) 
 
   return (
     <View className={className}>
-      {title && <Text className="text-3xl font-bold px-4 mb-2">{title}</Text>}
+      {title && (
+        <View className="mb-3 flex-row items-center px-5">
+          <View className="mr-2 h-5 w-1 rounded-full bg-[#f04452]" />
+          <Text className="text-2xl font-extrabold tracking-tight text-slate-950">
+            {title}
+          </Text>
+        </View>
+      )}
       <FlatList
         horizontal
         data={movies}
