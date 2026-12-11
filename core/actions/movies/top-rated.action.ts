@@ -1,4 +1,4 @@
-import { MovieDBMoviesResponse } from "../../../infraestructure/interfaces/moviedb-response";
+import { MovieResponse } from "../../../infraestructure/interfaces/movie.response";
 import { MovieMapper } from "../../../infraestructure/mappers/movie.mapper";
 import { movieApi } from "../api/movie-api";
 
@@ -9,7 +9,7 @@ interface Options {
 
 export const topRatedAction = async ({ page = 1, limit = 10 }: Options) => {
   try {
-    const { data } = await movieApi.get<MovieDBMoviesResponse>("/top_rated", {
+    const { data } = await movieApi.get<MovieResponse>("/top_rated", {
       params: {
         page: page,
       },
@@ -17,7 +17,7 @@ export const topRatedAction = async ({ page = 1, limit = 10 }: Options) => {
     // console.log(JSON.stringify(data, null, 2));
 
     // const movies = data.results.map((map) => MovieMapper.fromTheMovieDBToMovie(map) );
-    const movies = data.results.map(MovieMapper.fromTheMovieDBToMovie);
+    const movies = data.results.map(MovieMapper.toMovieEntity);
     // console.log(JSON.stringify(movies, null, 2));
 
     return movies;
