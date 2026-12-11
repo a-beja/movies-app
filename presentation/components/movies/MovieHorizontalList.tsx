@@ -1,11 +1,5 @@
 import { useEffect, useRef } from "react";
-import {
-  FlatList,
-  NativeScrollEvent,
-  NativeSyntheticEvent,
-  Text,
-  View,
-} from "react-native";
+import { FlatList, NativeScrollEvent, NativeSyntheticEvent, Text, View } from "react-native";
 import { MovieEntity } from "../../../core/entities/movie.entity";
 import MoviePoster from "./MoviePoster";
 
@@ -16,12 +10,7 @@ interface Props {
   loadNextPage?: () => void;
 }
 
-const MovieHorizontalList = ({
-  title,
-  movies,
-  className,
-  loadNextPage,
-}: Props) => {
+const MovieHorizontalList = ({ title, movies, className, loadNextPage }: Props) => {
   const isLoading = useRef(false);
 
   useEffect(() => {
@@ -34,8 +23,7 @@ const MovieHorizontalList = ({
     if (isLoading.current) return;
 
     const { contentOffset, layoutMeasurement, contentSize } = event.nativeEvent;
-    const isEndReached =
-      contentOffset.x + layoutMeasurement.width + 600 >= contentSize.width;
+    const isEndReached = contentOffset.x + layoutMeasurement.width + 600 >= contentSize.width;
 
     if (!isEndReached) return;
 
@@ -57,9 +45,7 @@ const MovieHorizontalList = ({
         showsHorizontalScrollIndicator={false}
         ItemSeparatorComponent={() => <View style={{ width: 10 }} />}
         keyExtractor={(item, i) => `${item.id}-${i}`}
-        renderItem={({ item }) => (
-          <MoviePoster id={item.id} poster={item.poster} smallPoster />
-        )}
+        renderItem={({ item }) => <MoviePoster id={item.id} poster={item.poster} smallPoster />}
         onScroll={onScroll}
       />
     </View>

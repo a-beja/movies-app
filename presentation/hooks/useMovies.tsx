@@ -4,17 +4,19 @@ import { popularAction } from "../../core/actions/movies/popular.action";
 import { topRatedAction } from "../../core/actions/movies/top-rated.action";
 import { upcomingAction } from "../../core/actions/movies/upcoming.action";
 
+const ONE_DAY = 1000 * 60 * 60 * 24;
+
 export const useMovies = () => {
   const nowPlayingQuery = useQuery({
     queryKey: ["movies", "nowPlaying"],
     queryFn: nowPlayingAction,
-    staleTime: 1000 * 60 * 60 * 24, // fresh for 24h
+    staleTime: ONE_DAY, // fresh for 24h
   });
 
   const popularQuery = useQuery({
     queryKey: ["movies", "popular"],
     queryFn: popularAction,
-    staleTime: 1000 * 60 * 60 * 24, // fresh for 24h
+    staleTime: ONE_DAY, // fresh for 24h
   });
 
   const topRatedQuery = useInfiniteQuery({
@@ -24,14 +26,14 @@ export const useMovies = () => {
       console.log(pageParam);
       return topRatedAction({ page: pageParam });
     },
-    staleTime: 1000 * 60 * 60 * 24, // fresh for 24h
+    staleTime: ONE_DAY, // fresh for 24h
     getNextPageParam: (lastPage, pages) => pages.length + 1,
   });
 
   const upcomingQuery = useQuery({
     queryKey: ["movies", "upcoming"],
     queryFn: upcomingAction,
-    staleTime: 1000 * 60 * 60 * 24, // fresh for 24h
+    staleTime: ONE_DAY, // fresh for 24h
   });
 
   return {
