@@ -5,7 +5,7 @@ const IMG_URL = "https://image.tmdb.org/t/p/w500";
 const NO_IMG_URL = "https://i.stack.imgur.com/l60Hf.png";
 
 export class CastMapper {
-  static toMovieEntity = (actor: Cast): CastEntity => {
+  static toCastEntity = (actor: Cast): CastEntity => {
     return {
       id: actor.id,
       name: actor.name,
