@@ -1,6 +1,6 @@
-export interface Cast {
+export interface CastEntity {
   id: number;
   name: string;
-  character: string;
+  character?: string;
   avatar: string;
 }

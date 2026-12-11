@@ -1,10 +1,10 @@
-import { MovieDetailsResponse } from "../../../infraestructure/interfaces/movie-details.response";
 import { MovieMapper } from "../../../infraestructure/mappers/movie.mapper";
+import { CastEntity } from "../../entities/cast.entity";
 import { movieApi } from "../api/movie-api";
 
 export const getMovieActors = async (id: number) => {
   try {
-    const { data } = await movieApi.get<MovieDetailsResponse>(`/${id}/credits`);
+    const { data } = await movieApi.get<CastEntity>(`/${id}/credits`);
 
     console.log("Película - HTTP cargada");
 
