@@ -19,7 +19,7 @@ const MovieScreen = () => {
   }
 
   return (
-    <ScrollView>
+    <ScrollView className="bg-neutral-100">
       <MovieHeader
         originalTitle={movieQuery.data.originalTitle}
         poster={movieQuery.data.poster}
