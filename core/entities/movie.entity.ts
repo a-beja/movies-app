@@ -1,9 +1,9 @@
-import { MoviesEntity } from "./movies.entity";
-
-export interface MovieEntity extends MoviesEntity {
-  genres: string[];
-  duration: number;
-  budget: number;
-  originalTitle: string;
-  productionCompanies: string[];
+export interface MovieEntity {
+  id: number;
+  title: string;
+  description: string;
+  releaseDate?: Date;
+  rating?: number;
+  poster: string;
+  backdrop: string;
 }

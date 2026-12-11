@@ -1,5 +1,5 @@
-import { MovieEntity } from "../../core/entities/movie.entity";
-import { MoviesEntity } from "../../core/entities/movies.entity";
+import { MovieEntity } from "../../core/entities/movie-details.entity";
+import { MoviesEntity } from "../../core/entities/movie.entity";
 import { MovieResponse } from "../interfaces/movie-details.response";
 import { Result } from "../interfaces/movies.response";
 
